@@ -1,0 +1,15 @@
+# JWT 설정
+
+jwt:
+  # 256비트(32바이트) 이상의 시크릿 키 (운영 환경에서는 환경 변수로 관리)
+  secret: your-256-bit-secret-your-256-bit-secret-your-256-bit-secret
+  # Access Token 유효 기간 (초 단위, 기본: 1시간)
+  access-token-validity-in-seconds: 3600
+  # Refresh Token 유효 기간 (초 단위, 기본: 7일)
+  refresh-token-validity-in-seconds: 604800
+
+spring:
+  security:
+    # 인증 실패 시 응답 설정 (선택사항)
+    filter:
+      dispatcher-types: request, error, async, forward, include
